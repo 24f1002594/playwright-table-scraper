@@ -1,0 +1,9 @@
+{
+  "name": "playwright-table-scraper",
+  "version": "1.0.0",
+  "description": "Scrape tables from JS-rendered pages using Playwright",
+  "main": "scrape_tables.js",
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}
